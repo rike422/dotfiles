@@ -2,13 +2,13 @@
 externals:
   tokf:
     repo: mpecan/tokf
-    version: v0.2.53
+    version: v0.2.55
     tag_prefix: tokf-
     triples:
       darwin/amd64: x86_64-apple-darwin
       darwin/arm64: aarch64-apple-darwin
       linux/amd64: x86_64-unknown-linux-gnu
     checksums:
-      aarch64-apple-darwin: d1687b01a69e85221f598ef06bd224b49225846a2b76e87c20f47a08d58bbe8d
-      x86_64-apple-darwin: 8f6193547d67ba3bd1b51a90ea4618b0282a32fa29fba1b70ebb2d8487d34b14
-      x86_64-unknown-linux-gnu: 65db22c562b03929f613f6474e4aea892ab5270dd43dd25ce5f1fe66eb5ca126
+      aarch64-apple-darwin: a4dbacd01da42bf2a430c15324689524f52d874ee1fac7041fe0300f2c0f71c9
+      x86_64-apple-darwin: 8f818f95226281ba62f170768d97004e3e8b2aeb5c22c91a57fc39280bef07b3
+      x86_64-unknown-linux-gnu: c96c85f2448c06e0210853c45b43736b376ecc73e38b74ace7cbd5a731904276
